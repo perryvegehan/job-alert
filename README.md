@@ -89,5 +89,5 @@ Use quotes or commas for names with spaces: `search "Goldman Sachs"`.
 ### For whoever shares this with students
 
 - To add or fix a company, edit `companies.json`. Use `url` for a job-board link, `urls` for several job sites, or `careers` alone for a site that can't be read.
-- To keep everyone's list up to date without sending new files, host `companies.json` somewhere public, such as a GitHub raw link. Put that link in `DIRECTORY_URL` near the top of `job_alert.py`. Each copy checks for updates once a day.
+- Every copy of the script downloads `companies.json` from this GitHub repository once a day (`DIRECTORY_URL` near the top of `job_alert.py`). So when you push a change to `companies.json`, students get it automatically, without downloading again.
 - Supported job sites: Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Oracle Recruiting, Amazon and Google.
