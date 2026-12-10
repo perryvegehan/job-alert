@@ -23,7 +23,7 @@ On the GitHub page, click the green **Code** button, then **Download ZIP**, and 
 ## 2. Start it
 
 - **Windows:** double-click **`Job Alert (Windows).bat`**
-- **Mac:** double-click **`Job Alert (Mac).command`**. If your Mac says it's "from an unidentified developer", right-click the file, choose **Open**, then **Open** again.
+- **Mac:** double-click **`Job Alert (Mac).command`**. If your Mac blocks it ("unidentified developer" or "can't be opened"), open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. On older macOS, right-click the file and choose **Open** instead. Or skip the file: open Terminal in this folder and type `python3 job_alert.py`.
 
 The first time, it asks 7 quick questions:
 
